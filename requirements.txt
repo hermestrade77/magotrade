@@ -1,0 +1,8 @@
+MetaTrader5
+yfinance
+ta
+requests
+beautifulsoup4
+pandas
+transformers
+torch
